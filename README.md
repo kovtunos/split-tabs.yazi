@@ -10,7 +10,7 @@ Open two folders side by side in [Yazi](https://yazi-rs.github.io/). Press `F5` 
 ya pkg add kovtunos/split-tabs
 ```
 
-Append this block to Yazi’s `keymap.toml`. If you already use `prepend_keymap = [...]` under `[mgr]`, paste the five rows from [the list-format keymap](keymap.toml) inside your existing list instead.
+Append this block to Yazi’s `keymap.toml`. If you already use `prepend_keymap = [...]` under `[mgr]`, paste the entries from [the list-format keymap](keymap.toml) inside your existing list instead.
 
 ```toml
 [[mgr.prepend_keymap]]
@@ -24,6 +24,10 @@ run = "plugin split-tabs spl_switch_tab"
 [[mgr.prepend_keymap]]
 on = "<F3>"
 run = "plugin split-tabs spl_preview"
+
+[[mgr.prepend_keymap]]
+on = "<Esc>"
+run = "plugin split-tabs spl_escape"
 
 [[mgr.prepend_keymap]]
 on = "<F5>"
@@ -46,6 +50,7 @@ Restart Yazi and press `\` to open the second pane.
 | `Tab` | Switch panes |
 | `Space` | Select or deselect a file (Yazi default) |
 | `F3` | Toggle the preview below both panes |
+| `Esc` | Close the preview if open; otherwise use Yazi’s normal Escape action |
 | `F5` | Copy to the other pane |
 | `F6` | Move to the other pane |
 

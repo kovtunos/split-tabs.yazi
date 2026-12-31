@@ -15,7 +15,9 @@ Each successfully transferred file loses its selection in the source pane. If pa
 
 ## Preview a file
 
-Place the cursor on the file and press `F3`. The preview opens below the two panes without switching folders. Press `F3` again to hide it.
+Place the cursor on the file and press `F3`. The preview opens below the two panes without switching folders. Press `Esc` or `F3` to close it without clearing your selection. With the preview closed, `Esc` works as usual.
+
+**Upgrading from v1.0.0:** Update the plugin first, then add the `<Esc>` binding from the [README](../README.md#installation) to your keymap. There is no need to change the `F3` binding.
 
 ## Configure the shortcuts
 

@@ -397,6 +397,12 @@ local function entry(st, job)
         spl_move()
     elseif act == "spl_preview" then
         spl_preview()
+    elseif act == "spl_escape" then
+        if dp and dp.preview then
+            spl_preview()
+        else
+            ya.emit("escape", {})
+        end
     end
 end
 
