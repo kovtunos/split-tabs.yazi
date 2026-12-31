@@ -1,0 +1,8 @@
+[mgr]
+prepend_keymap = [
+  { on = "\\", run = "plugin split-tabs spl_toggle" },
+  { on = "<Tab>", run = "plugin split-tabs spl_switch_tab" },
+  { on = "<F5>", run = ["escape --visual", "plugin split-tabs spl_copy"] },
+  { on = "<F6>", run = ["escape --visual", "plugin split-tabs spl_move"] },
+  { on = "<F3>", run = "plugin split-tabs spl_preview" },
+]
